@@ -129,9 +129,4 @@ highlight DiffAdd               ctermbg=Darkblue                          cterm=
 highlight DiffChange                                                      cterm=NONE
 highlight DiffText              ctermbg=Darkred     ctermfg=White         cterm=NONE
 
-" #vim sais: bad idea, too much uncertainties
-" if has('termguicolors') && $COLORTERM ==# 'truecolor'
-"   set termguicolors
-" endif
-
 " vim:sw=2 sts=2 et
