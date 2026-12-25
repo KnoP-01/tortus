@@ -1,13 +1,13 @@
 " Vim color file
-" A copy+paste color scheme
 " Designed to be used with the syntax files for KRL and Rapid
 " Maintainer: Patrick Meiser-Knosowski <knosowski@graeffrobotics.de>
 " Version: 1.0.15
-" Last Change: 06. Mar 2026
+" Last Change: 25. Dec 2026
 "
 " Credits: Thorsten Maerz (torte.vim vimscript #111), 
 "          Sergei Matusevich (motus.vim vimscript #1393) and 
 "          Robert Melton (metacosm.vim vimscript #985) 
+"          I learned a lot from their work. Thanks.
 "
 " Installation: copy this file to ~/.vim/colors/ directory and add 
 " "colorscheme tortusless" to your ~/.vimrc file
