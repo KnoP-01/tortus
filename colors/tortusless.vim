@@ -64,8 +64,8 @@ highlight Todo              guibg=#404040       guifg=white         gui=NONE
 highlight SignColumn        guibg=black         guifg=magenta       gui=NONE
 highlight CursorLineSign    guibg=black         guifg=magenta       gui=UNDERLINE
 " list chars and the like
-highlight NonText                               guifg=#FF1717       gui=NONE
-highlight SpecialKey                            guifg=#FF1717       gui=NONE
+highlight NonText                               guifg=#B09090       gui=BOLD
+highlight SpecialKey                            guifg=#FF3030       gui=NONE
 " Diff
 highlight DiffDelete        guibg=#004646       guifg=#007070       gui=NONE
 highlight DiffAdd           guibg=#000046                           gui=NONE
@@ -114,7 +114,7 @@ highlight Pmenu                 ctermbg=black       ctermfg=white         cterm=
 highlight PmenuSel              ctermbg=magenta     ctermfg=black         cterm=NONE
 " list chars and the like
 highlight NonText                                   ctermfg=red           cterm=NONE
-highlight SpecialKey                                ctermfg=red           cterm=NONE
+highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
 " Diff
 highlight DiffDelete            ctermbg=darkcyan                          cterm=NONE
 highlight DiffAdd               ctermbg=darkblue                          cterm=NONE
