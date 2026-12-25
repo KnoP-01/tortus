@@ -68,6 +68,9 @@ highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
 " list chars and the like
 highlight NonText                               guifg=#B09090       gui=BOLD
 highlight SpecialKey                            guifg=#FF3030       gui=NONE
+highlight ModeMsg                                                   gui=BOLD
+highlight MoreMsg                                                   gui=BOLD
+highlight Question                                                  gui=BOLD
 " Tabs
 highlight Title                                 guifg=#DDCC77       gui=NONE
 highlight! link TabLine      StatusLineNC
