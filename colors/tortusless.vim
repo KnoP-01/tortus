@@ -54,6 +54,8 @@ highlight SpecialChar       guibg=#181818       guifg=#ff7800       gui=NONE
 highlight Exception         guibg=black         guifg=#FFC030       gui=NONE
 highlight String            guibg=#181818       guifg=Orange        gui=NONE
 highlight CursorLine        guibg=black                             gui=UNDERLINE 
+highlight CursorColumn      guibg=#444444
+highlight CursorLineNr      guibg=Black         guifg=Orange        gui=UNDERLINE,BOLD
 highlight MatchParen        guibg=purple        guifg=yellow        gui=NONE
 highlight Pmenu             guibg=grey20        guifg=white         gui=NONE
 highlight PmenuSel          guibg=#00ff00       guifg=black         gui=NONE
@@ -62,7 +64,7 @@ highlight Conceal           guibg=#404040       guifg=orange        gui=NONE
 highlight Constant          guibg=black         guifg=Orange        gui=NONE
 highlight Todo              guibg=#404040       guifg=white         gui=NONE
 highlight SignColumn        guibg=black         guifg=magenta       gui=NONE
-highlight CursorLineSign    guibg=black         guifg=magenta       gui=UNDERLINE
+highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
 " list chars and the like
 highlight NonText                               guifg=#B09090       gui=BOLD
 highlight SpecialKey                            guifg=#FF3030       gui=NONE
