@@ -26,56 +26,64 @@ highlight link markdownCode       Operator
 highlight link markdownCodeBlock  Operator
 
 " GUI
+" Primary stuff
 highlight Normal            guibg=Black         guifg=Grey80        gui=NONE
-highlight Search            guibg=Orange        guifg=Black         gui=BOLD
 highlight Visual            guibg=Grey          guifg=Black         gui=BOLD
+highlight Search            guibg=Orange        guifg=Black         gui=BOLD
+" Cursor, lines, columns"
 highlight Cursor            guibg=#00ff00       guifg=Black         gui=BOLD
-highlight Comment                               guifg=#9090B0       gui=NONE
-highlight ColorColumn       guibg=#1c1c1c
-highlight StatusLine        guibg=#556600       guifg=#EEEEEE       gui=NONE
-highlight StatusLineNC      guibg=#444444       guifg=#99BB00       gui=NONE
-highlight Statement                             guifg=Yellow        gui=NONE
-highlight Label                                 guifg=#FFC030       gui=NONE
-highlight VertSplit         guibg=#444444       guifg=#99BB00       gui=BOLD
-highlight FoldColumn        guibg=Black         guifg=White         gui=BOLD
-highlight Type                                                      gui=NONE
-highlight Typedef           guibg=Black         guifg=#b0e020       gui=NONE
-highlight StorageClass      guibg=Black         guifg=#a0db35       gui=NONE
-highlight Folded            guibg=Black         guifg=#a0db35       gui=NONE
-highlight Identifier        guibg=Black         guifg=#00eeee       gui=NONE
-highlight Function          guibg=Black         guifg=#00dddd       gui=NONE
-highlight BuildInFunction   guibg=Black         guifg=#00aaaa       gui=NONE
-highlight Sysvars           guibg=Black         guifg=White         gui=NONE
-highlight Movement          guibg=Black         guifg=#00f000       gui=NONE
-highlight Continue                              guifg=#646423       gui=NONE
-highlight Operator          guibg=Black         guifg=#f05400       gui=NONE
-highlight Delimiter         guibg=Black         guifg=#ff7800       gui=NONE
-highlight SpecialChar       guibg=#181818       guifg=#ff7800       gui=NONE
-highlight Exception         guibg=Black         guifg=#FFC030       gui=NONE
-highlight String            guibg=#181818       guifg=Orange        gui=NONE
 highlight CursorLine        guibg=Black                             gui=UNDERLINE 
 highlight CursorColumn      guibg=#444444
 highlight CursorLineNr      guibg=Black         guifg=Orange        gui=UNDERLINE,BOLD
+highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
+highlight FoldColumn        guibg=Black         guifg=White         gui=BOLD
+highlight SignColumn        guibg=Black         guifg=Magenta       gui=NONE
+highlight ColorColumn       guibg=#1c1c1c
 highlight MatchParen        guibg=Purple        guifg=Yellow        gui=NONE
+" Window borders
+highlight StatusLine        guibg=#556600       guifg=#EEEEEE       gui=NONE
+highlight StatusLineNC      guibg=#444444       guifg=#99BB00       gui=NONE
+highlight VertSplit         guibg=#444444       guifg=#99BB00       gui=BOLD
+" Replacements for hidden text
+highlight Conceal           guibg=#404040       guifg=Orange        gui=NONE
+highlight Folded            guibg=Black         guifg=#a0db35       gui=NONE
+" Syntax items comments
+highlight Comment                               guifg=#9090B0       gui=NONE
+highlight Todo              guibg=#404040       guifg=White         gui=NONE
+" Syntax items
+highlight Label                                 guifg=#FFC030       gui=NONE
+highlight Statement                             guifg=Yellow        gui=NONE
+highlight Exception         guibg=Black         guifg=#FFC030       gui=NONE
+highlight Movement          guibg=Black         guifg=#00f000       gui=NONE
+highlight Continue                              guifg=#646423       gui=NONE
+highlight Identifier        guibg=Black         guifg=#00eeee       gui=NONE
+highlight Sysvars           guibg=Black         guifg=White         gui=NONE
+highlight Function          guibg=Black         guifg=#00dddd       gui=NONE
+highlight BuildInFunction   guibg=Black         guifg=#00aaaa       gui=NONE
+highlight Type                                                      gui=NONE
+highlight Typedef           guibg=Black         guifg=#b0e020       gui=NONE
+highlight StorageClass      guibg=Black         guifg=#a0db35       gui=NONE
+highlight Operator          guibg=Black         guifg=#f05400       gui=NONE
+highlight Delimiter         guibg=Black         guifg=#ff7800       gui=NONE
+highlight Constant          guibg=Black         guifg=Orange        gui=NONE
+highlight String            guibg=#181818       guifg=Orange        gui=NONE
+highlight SpecialChar       guibg=#181818       guifg=#ff7800       gui=NONE
+" Menus
 highlight Pmenu             guibg=Grey20        guifg=White         gui=NONE
 highlight PmenuSel          guibg=#00ff00       guifg=Black         gui=NONE
 highlight WildMenu          guibg=Cyan          guifg=Black         gui=NONE
-highlight Conceal           guibg=#404040       guifg=Orange        gui=NONE
-highlight Constant          guibg=Black         guifg=Orange        gui=NONE
-highlight Todo              guibg=#404040       guifg=White         gui=NONE
-highlight SignColumn        guibg=Black         guifg=Magenta       gui=NONE
-highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
-" list chars and the like
+" Nontext stuff
 highlight NonText                               guifg=#B09090       gui=BOLD
 highlight SpecialKey                            guifg=#FF3030       gui=NONE
-highlight ModeMsg                                                   gui=BOLD
-highlight MoreMsg                                                   gui=BOLD
-highlight Question                                                  gui=BOLD
-" Tabs
-highlight Title                                 guifg=#DDCC77       gui=NONE
+" Tabs, see also highlight Title
 highlight! link TabLine      StatusLineNC
 highlight! link TabLineFill  StatusLineNC
 highlight! link TabLineSel   StatusLine
+" Interaction
+highlight Title                                 guifg=#DDCC77       gui=NONE
+highlight ModeMsg                                                   gui=BOLD
+highlight MoreMsg                                                   gui=BOLD
+highlight Question                                                  gui=BOLD
 " Diff
 highlight DiffDelete        guibg=#004646       guifg=#007070       gui=NONE
 highlight DiffAdd           guibg=#000046                           gui=NONE
@@ -125,7 +133,12 @@ highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=
 " list chars and the like
 highlight NonText                                   ctermfg=Red           cterm=NONE
 highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
+" Tabs
 highlight Title                                     ctermfg=Yellow        cterm=NONE
+" Tabs are done in Gui part of this file
+" highlight! link TabLine      StatusLineNC
+" highlight! link TabLineFill  StatusLineNC
+" highlight! link TabLineSel   StatusLine
 " Diff
 highlight DiffDelete            ctermbg=Darkcyan                          cterm=NONE
 highlight DiffAdd               ctermbg=Darkblue                          cterm=NONE
