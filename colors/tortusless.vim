@@ -68,6 +68,11 @@ highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
 " list chars and the like
 highlight NonText                               guifg=#B09090       gui=BOLD
 highlight SpecialKey                            guifg=#FF3030       gui=NONE
+" Tabs
+highlight Title                                 guifg=#DDCC77       gui=NONE
+highlight! link TabLine      StatusLineNC
+highlight! link TabLineFill  StatusLineNC
+highlight! link TabLineSel   StatusLine
 " Diff
 highlight DiffDelete        guibg=#004646       guifg=#007070       gui=NONE
 highlight DiffAdd           guibg=#000046                           gui=NONE
@@ -117,6 +122,7 @@ highlight PmenuSel              ctermbg=magenta     ctermfg=black         cterm=
 " list chars and the like
 highlight NonText                                   ctermfg=red           cterm=NONE
 highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
+highlight Title                                     ctermfg=Yellow        cterm=NONE
 " Diff
 highlight DiffDelete            ctermbg=darkcyan                          cterm=NONE
 highlight DiffAdd               ctermbg=darkblue                          cterm=NONE
