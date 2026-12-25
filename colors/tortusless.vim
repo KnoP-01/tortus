@@ -126,7 +126,7 @@ highlight Title                                     ctermfg=Yellow        cterm=
 " Diff
 highlight DiffDelete            ctermbg=darkcyan                          cterm=NONE
 highlight DiffAdd               ctermbg=darkblue                          cterm=NONE
-highlight DiffChange                                                      cterm=BOLD
+highlight DiffChange                                                      cterm=NONE
 highlight DiffText              ctermbg=darkred    ctermfg=white          cterm=NONE
 
 " #vim sais: bad idea, too much uncertainties
