@@ -1,16 +1,19 @@
 " Vim color file
-" A copy+paste color scheme
 " Designed to be used with the syntax files for KRL and Rapid
 " Maintainer: Patrick Meiser-Knosowski <knosowski@graeffrobotics.de>
-" Version: 1.0.15
-" Last Change: 06. Mar 2026
+" Version: 1.9.0
+" Last Change: 25. Dec 2026
+"
+" The old tortus.vim has not been maintained for a long time now.
+" tortusless.vim has taken its place.
 "
 " Credits: Thorsten Maerz (torte.vim vimscript #111), 
 "          Sergei Matusevich (motus.vim vimscript #1393) and 
 "          Robert Melton (metacosm.vim vimscript #985) 
+"          I learned a lot from their work. Thanks.
 "
 " Installation: copy this file to ~/.vim/colors/ directory and add 
-" "colorscheme tortus" to your ~/.vimrc file
+"               "colorscheme tortus" to your ~/.vimrc file.
 
 set background=dark
 hi clear
@@ -26,41 +29,64 @@ highlight link markdownCode       Operator
 highlight link markdownCodeBlock  Operator
 
 " GUI
+" Primary stuff
 highlight Normal            guibg=Black         guifg=Grey80        gui=NONE
+highlight Visual            guibg=Grey          guifg=Black         gui=BOLD
 highlight Search            guibg=Orange        guifg=Black         gui=BOLD
-highlight Visual            guibg=Grey          guifg=Black         gui=NONE
+" Cursor, lines, columns
 highlight Cursor            guibg=#00ff00       guifg=Black         gui=BOLD
-highlight Comment                               guifg=#9090B0       gui=NONE
-highlight ColorColumn       guibg=#1c1c1c
-highlight StatusLine        guibg=#204040       guifg=White         gui=NONE
-highlight StatusLineNC      guibg=#102020       guifg=#666666       gui=NONE
-highlight Statement                             guifg=Yellow        gui=NONE
-highlight Label                                 guifg=#FFC030       gui=NONE
-highlight VertSplit         guibg=#102020       guifg=Grey25        gui=BOLD
+highlight CursorLine        guibg=Black                             gui=UNDERLINE 
+highlight CursorColumn      guibg=#444444
+highlight CursorLineNr      guibg=Black         guifg=Orange        gui=UNDERLINE,BOLD
+highlight CursorLineSign    guibg=Black         guifg=Orange        gui=NONE
 highlight FoldColumn        guibg=Black         guifg=White         gui=BOLD
-highlight Type                                                      gui=NONE
-highlight Typedef           guibg=black         guifg=#00ff8c       gui=NONE
-highlight StorageClass      guibg=Black         guifg=#a0db35       gui=NONE
-highlight Folded            guibg=black         guifg=#00ff00       gui=NONE
-highlight Special                               guifg=#c84600       gui=NONE
-highlight Delimiter                             guifg=Orange        gui=NONE
-highlight Function          guibg=Black         guifg=Cyan          gui=NONE
-highlight BuildInFunction   guibg=Black         guifg=#00d5d5       gui=NONE
-highlight Sysvars           guibg=black         guifg=white         gui=NONE
-highlight Movement          guibg=black         guifg=#00ff00       gui=NONE
+highlight SignColumn        guibg=Black         guifg=Magenta       gui=NONE
+highlight ColorColumn       guibg=#1c1c1c
+highlight MatchParen        guibg=Purple        guifg=Yellow        gui=NONE
+" Window borders
+highlight StatusLine        guibg=#556600       guifg=#EEEEEE       gui=NONE
+highlight StatusLineNC      guibg=#444444       guifg=#99BB00       gui=NONE
+highlight VertSplit         guibg=#444444       guifg=#99BB00       gui=BOLD
+" Replacements for hidden text
+highlight Conceal           guibg=#404040       guifg=Orange        gui=NONE
+highlight Folded            guibg=Black         guifg=#a0db35       gui=NONE
+" Syntax items comments
+highlight Comment                               guifg=#9090B0       gui=NONE
+highlight Todo              guibg=#404040       guifg=White         gui=NONE
+" Syntax items
+highlight Label                                 guifg=#FFC030       gui=NONE
+highlight Statement                             guifg=Yellow        gui=NONE
+highlight Exception         guibg=Black         guifg=#FFC030       gui=NONE
+highlight Movement          guibg=Black         guifg=#00f000       gui=NONE
 highlight Continue                              guifg=#646423       gui=NONE
-highlight Operator          guibg=black         guifg=#c84600       gui=NONE
-highlight Exception         guibg=black         guifg=Orange        gui=NONE
-highlight String            guibg=#181818       guifg=lightred      gui=NONE
-highlight SpecialChar       guibg=#181818       guifg=Brown         gui=NONE
-highlight CursorLine        guibg=#252525
-highlight MatchParen        guibg=purple        guifg=yellow        gui=NONE
-highlight Pmenu             guibg=grey20        guifg=white         gui=NONE
-highlight PmenuSel          guibg=#00ff00       guifg=black         gui=NONE
-highlight WildMenu          guibg=cyan          guifg=black         gui=NONE
-highlight Conceal           guibg=#404040       guifg=orange        gui=NONE
-highlight SignColumn        guibg=black         guifg=magenta       gui=NONE
-highlight CursorLineSign    guibg=black         guifg=magenta       gui=UNDERLINE
+highlight Identifier        guibg=Black         guifg=#00eeee       gui=NONE
+highlight Sysvars           guibg=Black         guifg=White         gui=NONE
+highlight Function          guibg=Black         guifg=#00dddd       gui=NONE
+highlight BuildInFunction   guibg=Black         guifg=#00aaaa       gui=NONE
+highlight Type                                                      gui=NONE
+highlight Typedef           guibg=Black         guifg=#b0e020       gui=NONE
+highlight StorageClass      guibg=Black         guifg=#a0db35       gui=NONE
+highlight Operator          guibg=Black         guifg=#f05400       gui=NONE
+highlight Delimiter         guibg=Black         guifg=#ff7800       gui=NONE
+highlight Constant          guibg=Black         guifg=Orange        gui=NONE
+highlight String            guibg=#181818       guifg=Orange        gui=NONE
+highlight SpecialChar       guibg=#181818       guifg=#ff7800       gui=NONE
+" Menus
+highlight Pmenu             guibg=Grey20        guifg=White         gui=NONE
+highlight PmenuSel          guibg=#00ff00       guifg=Black         gui=NONE
+highlight WildMenu          guibg=Cyan          guifg=Black         gui=NONE
+" Nontext stuff
+highlight NonText                               guifg=#B09090       gui=BOLD
+highlight SpecialKey                            guifg=#FF3030       gui=NONE
+" Tabs, see also highlight Title
+highlight! link TabLine      StatusLineNC
+highlight! link TabLineFill  StatusLineNC
+highlight! link TabLineSel   StatusLine
+" Interaction
+highlight Title                                 guifg=#DDCC77       gui=NONE
+highlight ModeMsg                                                   gui=BOLD
+highlight MoreMsg                                                   gui=BOLD
+highlight Question                                                  gui=BOLD
 " Diff
 highlight DiffDelete        guibg=#004646       guifg=#007070       gui=NONE
 highlight DiffAdd           guibg=#000046                           gui=NONE
@@ -69,53 +95,57 @@ highlight DiffText          guibg=#8c0000                           gui=NONE
 
 " Console
 highlight Normal                ctermbg=Black       ctermfg=LightGrey     cterm=NONE
-highlight Statement             ctermbg=black       ctermfg=Yellow        cterm=NONE
-highlight Label                 ctermbg=black       ctermfg=Brown         cterm=NONE
-highlight Continue              ctermbg=black       ctermfg=Yellow        cterm=NONE
-highlight Search                ctermbg=green       ctermfg=Black         cterm=NONE
+highlight Statement             ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Label                 ctermbg=Black       ctermfg=Brown         cterm=NONE
+highlight Continue              ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Search                ctermbg=Green       ctermfg=Black         cterm=NONE
 highlight Visual                ctermbg=Grey        ctermfg=Black         cterm=NONE
-highlight Cursor                ctermbg=Green       ctermfg=Black
-highlight Constant              ctermbg=black       ctermfg=white         cterm=NONE
-highlight String                ctermbg=black       ctermfg=white         cterm=NONE
-highlight SpecialChar           ctermbg=black       ctermfg=LightGrey     cterm=NONE
-highlight Operator              ctermbg=black       ctermfg=Red           cterm=NONE
-highlight Special                                   ctermfg=brown         cterm=NONE
-highlight Delimiter                                 ctermfg=brown         cterm=NONE
-highlight Comment                                   ctermfg=darkgray      cterm=NONE
+highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
+highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
+highlight String                ctermbg=Black       ctermfg=White         cterm=NONE
+highlight SpecialChar           ctermbg=Black       ctermfg=LightGrey     cterm=NONE
+highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=NONE
+highlight Special                                   ctermfg=Brown         cterm=NONE
+highlight Delimiter                                 ctermfg=Brown         cterm=NONE
+highlight Comment                                   ctermfg=Darkgray      cterm=NONE
 highlight ColorColumn           ctermbg=0
-highlight MatchParen            ctermbg=magenta     ctermfg=yellow        cterm=NONE
-highlight Todo                  ctermbg=Yellow      ctermfg=Darkgray      cterm=NONE
-highlight StatusLine            ctermbg=lightgrey   ctermfg=black         cterm=NONE
-highlight StatusLineNC          ctermbg=darkgrey    ctermfg=lightgrey     cterm=NONE
-highlight VertSplit             ctermbg=DarkGrey    ctermfg=lightgrey     cterm=BOLD
-highlight Exception             ctermbg=black       ctermfg=Yellow        cterm=NONE
+highlight MatchParen            ctermbg=Magenta     ctermfg=Yellow        cterm=NONE
+highlight Todo                  ctermbg=Black       ctermfg=Red           cterm=NONE
+highlight StatusLine            ctermbg=Lightgrey   ctermfg=Black         cterm=NONE
+highlight StatusLineNC          ctermbg=Darkgrey    ctermfg=Lightgrey     cterm=NONE
+highlight VertSplit             ctermbg=DarkGrey    ctermfg=Lightgrey     cterm=BOLD
+highlight Exception             ctermbg=Black       ctermfg=Yellow        cterm=NONE
 highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
-highlight Type                                      ctermfg=darkgreen     cterm=NONE
-highlight Typedef                                   ctermfg=darkgreen     cterm=NONE
-highlight StorageClass                              ctermfg=darkgreen     cterm=NONE
-highlight Folded                ctermbg=black       ctermfg=green         cterm=NONE
-highlight Movement              ctermbg=black       ctermfg=green         cterm=NONE
-highlight Identifier            ctermbg=Black       ctermfg=cyan          cterm=NONE
-highlight Function              ctermbg=Black       ctermfg=cyan          cterm=NONE
-highlight BuildInFunction       ctermbg=Black       ctermfg=darkcyan      cterm=NONE
-highlight Sysvars               ctermbg=black       ctermfg=white         cterm=NONE
-highlight CursorLine            ctermbg=black
+highlight Type                                      ctermfg=Darkgreen     cterm=NONE
+highlight Typedef                                   ctermfg=Darkgreen     cterm=NONE
+highlight StorageClass                              ctermfg=Darkgreen     cterm=NONE
+highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
+highlight Movement              ctermbg=Black       ctermfg=Green         cterm=NONE
+highlight Identifier            ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight Function              ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight BuildInFunction       ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight Sysvars               ctermbg=Black       ctermfg=White         cterm=NONE
+highlight CursorLine            ctermbg=Black
 if has("win32")
   highlight CursorLine          ctermbg=Darkblue
 endif
-highlight PreProc                                   ctermfg=magenta       cterm=NONE
-highlight Underlined            ctermbg=Darkgrey    ctermfg=White         cterm=NONE
-highlight Pmenu                 ctermbg=black       ctermfg=white         cterm=NONE
-highlight PmenuSel              ctermbg=magenta     ctermfg=black         cterm=NONE
+highlight PreProc                                   ctermfg=Magenta       cterm=NONE
+highlight Underlined            ctermbg=Darkgrey    ctermfg=White         cterm=UNDERLINE
+highlight Pmenu                 ctermbg=Black       ctermfg=White         cterm=NONE
+highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=NONE
+" list chars and the like
+highlight NonText                                   ctermfg=Red           cterm=NONE
+highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
+" Tabs
+highlight Title                                     ctermfg=Yellow        cterm=NONE
+" Tabs are done in Gui part of this file
+" highlight! link TabLine      StatusLineNC
+" highlight! link TabLineFill  StatusLineNC
+" highlight! link TabLineSel   StatusLine
 " Diff
-highlight DiffDelete            ctermbg=darkcyan                          cterm=NONE
-highlight DiffAdd               ctermbg=darkblue                          cterm=NONE
-highlight DiffChange                                                      cterm=BOLD
-highlight DiffText              ctermbg=darkred    ctermfg=white          cterm=NONE
-
-" #vim sais: bad idea, too much uncertainties
-" if has('termguicolors') && $COLORTERM ==# 'truecolor'
-"   set termguicolors
-" endif
+highlight DiffDelete            ctermbg=Darkcyan                          cterm=NONE
+highlight DiffAdd               ctermbg=Darkblue                          cterm=NONE
+highlight DiffChange                                                      cterm=NONE
+highlight DiffText              ctermbg=Darkred     ctermfg=White         cterm=NONE
 
 " vim:sw=2 sts=2 et

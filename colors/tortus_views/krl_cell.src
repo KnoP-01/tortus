@@ -1,0 +1,58 @@
+&ACCESS RVP
+&COMMENT HANDLER on external automatic
+DEF  CELL ( )
+  ;FOLD INIT
+  DECL CHAR DMY[3]
+  DMY[]="---"
+  ;ENDFOLD (INIT)
+  ;FOLD BASISTECH INI
+  GLOBAL INTERRUPT DECL 3 WHEN $STOPMESS==TRUE DO IR_STOPM ( )
+  INTERRUPT ON 3
+  BAS (#INITMOV,0 )
+  ;ENDFOLD (BASISTECH INI)
+  ;FOLD CHECK HOME
+  $H_POS=XHOME
+  IF CHECK_HOME==TRUE THEN
+    P00 (#CHK_HOME,#PGNO_GET,DMY[],0 ) ;Testing Home-Position
+  ENDIF
+  ;ENDFOLD (CHECK HOME)
+  PTP xHome
+  masref_main ()
+  init ()
+  ;FOLD AUTOEXT INI
+  P00 (#INIT_EXT,#PGNO_GET,DMY[],0 ) ; Initialize extern mode
+  ;ENDFOLD (AUTOEXT INI)
+  LOOP
+    P00 (#EXT_PGNO,#PGNO_GET,DMY[],0 )
+    SWITCH  PGNO ; Select with Programnumber
+    CASE 1
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.-Request
+      braketestreq ()
+      tisch_a ()
+
+    CASE 2
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.-Request
+      braketestreq ()
+      tisch_b ()
+
+    CASE 100
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.
+      wartung ()
+
+    CASE 101
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.-Request
+      Fraesen()
+
+    CASE 102
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.-Request
+      Wechseln ()
+
+    CASE 104
+      P00 (#EXT_PGNO,#PGNO_ACKN,DMY[],0 ) ; Reset Progr.No.-Request
+      drehen ()
+
+    DEFAULT
+      P00 (#EXT_PGNO,#PGNO_FAULT,DMY[],0 )
+    ENDSWITCH
+  ENDLOOP
+END
