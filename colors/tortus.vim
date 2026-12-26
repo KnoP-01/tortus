@@ -94,54 +94,58 @@ highlight DiffChange        guibg=#460000                           gui=NONE
 highlight DiffText          guibg=#8c0000                           gui=NONE
 
 " Console
+" Primary stuff
 highlight Normal                ctermbg=Black       ctermfg=LightGrey     cterm=NONE
-highlight Statement             ctermbg=Black       ctermfg=Yellow        cterm=NONE
-highlight Label                 ctermbg=Black       ctermfg=Brown         cterm=NONE
-highlight Continue              ctermbg=Black       ctermfg=Yellow        cterm=NONE
-highlight Search                ctermbg=Green       ctermfg=Black         cterm=NONE
 highlight Visual                ctermbg=Grey        ctermfg=Black         cterm=NONE
+highlight Search                ctermbg=Green       ctermfg=Black         cterm=NONE
+" Cursor, lines, columns
 highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
-highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
-highlight String                ctermbg=Black       ctermfg=White         cterm=NONE
-highlight SpecialChar           ctermbg=Black       ctermfg=LightGrey     cterm=NONE
-highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=NONE
-highlight Special                                   ctermfg=Brown         cterm=NONE
-highlight Delimiter                                 ctermfg=Brown         cterm=NONE
-highlight Comment                                   ctermfg=Darkgray      cterm=NONE
-highlight ColorColumn           ctermbg=0
-highlight MatchParen            ctermbg=Magenta     ctermfg=Yellow        cterm=NONE
-highlight Todo                  ctermbg=Black       ctermfg=Red           cterm=NONE
-highlight StatusLine            ctermbg=Lightgrey   ctermfg=Black         cterm=NONE
-highlight StatusLineNC          ctermbg=Darkgrey    ctermfg=Lightgrey     cterm=NONE
-highlight VertSplit             ctermbg=DarkGrey    ctermfg=Lightgrey     cterm=BOLD
-highlight Exception             ctermbg=Black       ctermfg=Yellow        cterm=NONE
-highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
-highlight Type                                      ctermfg=Darkgreen     cterm=NONE
-highlight Typedef                                   ctermfg=Darkgreen     cterm=NONE
-highlight StorageClass                              ctermfg=Darkgreen     cterm=NONE
-highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
-highlight Movement              ctermbg=Black       ctermfg=Green         cterm=NONE
-highlight Identifier            ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
-highlight Function              ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
-highlight BuildInFunction       ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
-highlight Sysvars               ctermbg=Black       ctermfg=White         cterm=NONE
 highlight CursorLine            ctermbg=Black
 if has("win32")
   highlight CursorLine          ctermbg=Darkblue
 endif
+highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
+highlight ColorColumn           ctermbg=0
+highlight MatchParen            ctermbg=Magenta     ctermfg=Yellow        cterm=NONE
+" Window borders
+highlight StatusLine            ctermbg=Lightgrey   ctermfg=Black         cterm=NONE
+highlight StatusLineNC          ctermbg=Darkgrey    ctermfg=Lightgrey     cterm=NONE
+highlight VertSplit             ctermbg=DarkGrey    ctermfg=Lightgrey     cterm=BOLD
+" Replacements for hidden text
+highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
+" Syntax items comments
+highlight Comment                                   ctermfg=Darkgray      cterm=NONE
+highlight Todo                  ctermbg=Black       ctermfg=Red           cterm=NONE
+" Syntax items
+highlight Label                 ctermbg=Black       ctermfg=Brown         cterm=NONE
+highlight Statement             ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Exception             ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Movement              ctermbg=Black       ctermfg=Green         cterm=NONE
+highlight Continue              ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Identifier            ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight Sysvars               ctermbg=Black       ctermfg=White         cterm=NONE
+highlight Function              ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight BuildInFunction       ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight Type                                      ctermfg=Darkgreen     cterm=NONE
+highlight Typedef                                   ctermfg=Darkgreen     cterm=NONE
+highlight StorageClass                              ctermfg=Darkgreen     cterm=NONE
+highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=NONE
+highlight Delimiter                                 ctermfg=Brown         cterm=NONE
+highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
+highlight String                ctermbg=Black       ctermfg=White         cterm=NONE
+highlight SpecialChar           ctermbg=Black       ctermfg=LightGrey     cterm=NONE
+highlight Special                                   ctermfg=Brown         cterm=NONE
 highlight PreProc                                   ctermfg=Magenta       cterm=NONE
 highlight Underlined            ctermbg=Darkgrey    ctermfg=White         cterm=UNDERLINE
+" Menus
 highlight Pmenu                 ctermbg=Black       ctermfg=White         cterm=NONE
 highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=NONE
-" list chars and the like
+" Nontext stuff
 highlight NonText                                   ctermfg=Red           cterm=NONE
 highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
-" Tabs
+" Tabs are linked in the GUI part of this file, see also highlight Title
+" Interaction
 highlight Title                                     ctermfg=Yellow        cterm=NONE
-" Tabs are done in Gui part of this file
-" highlight! link TabLine      StatusLineNC
-" highlight! link TabLineFill  StatusLineNC
-" highlight! link TabLineSel   StatusLine
 " Diff
 highlight DiffDelete            ctermbg=Darkcyan                          cterm=NONE
 highlight DiffAdd               ctermbg=Darkblue                          cterm=NONE
