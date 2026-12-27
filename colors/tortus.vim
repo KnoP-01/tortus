@@ -2,7 +2,7 @@
 " Designed to be used with the syntax files for KRL and Rapid
 " Maintainer: Patrick Meiser-Knosowski <knosowski@graeffrobotics.de>
 " Version: 1.9.0
-" Last Change: 25. Dec 2026
+" Last Change: 27. Dec 2026
 "
 " The old tortus.vim has not been maintained for a long time now.
 " tortusless.vim has taken its place.
@@ -30,8 +30,8 @@ highlight link markdownCodeBlock  Operator
 
 " GUI
 " Primary stuff
-highlight Normal            guibg=Black         guifg=Grey80        gui=NONE
-highlight Visual            guibg=Grey          guifg=Black         gui=BOLD
+highlight Normal            guibg=Black         guifg=Gray80        gui=NONE
+highlight Visual            guibg=Gray          guifg=Black         gui=BOLD
 highlight Search            guibg=Orange        guifg=Black         gui=BOLD
 " Cursor, lines, columns
 highlight Cursor            guibg=#00ff00       guifg=Black         gui=BOLD
@@ -72,7 +72,7 @@ highlight Constant          guibg=Black         guifg=Orange        gui=NONE
 highlight String            guibg=#181818       guifg=Orange        gui=NONE
 highlight SpecialChar       guibg=#181818       guifg=#ff7800       gui=NONE
 " Menus
-highlight Pmenu             guibg=Grey20        guifg=White         gui=NONE
+highlight Pmenu             guibg=Gray20        guifg=White         gui=NONE
 highlight PmenuSel          guibg=#00ff00       guifg=Black         gui=NONE
 highlight WildMenu          guibg=Cyan          guifg=Black         gui=NONE
 " Nontext stuff
@@ -95,8 +95,8 @@ highlight DiffText          guibg=#8c0000                           gui=NONE
 
 " Console
 " Primary stuff
-highlight Normal                ctermbg=Black       ctermfg=LightGrey     cterm=NONE
-highlight Visual                ctermbg=Grey        ctermfg=Black         cterm=NONE
+highlight Normal                ctermbg=Black       ctermfg=LightGray     cterm=NONE
+highlight Visual                ctermbg=Gray        ctermfg=Black         cterm=NONE
 highlight Search                ctermbg=Green       ctermfg=Black         cterm=NONE
 " Cursor, lines, columns
 highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
@@ -105,12 +105,12 @@ if has("win32")
   highlight CursorLine          ctermbg=Darkblue
 endif
 highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
-highlight ColorColumn           ctermbg=0
+highlight ColorColumn           ctermbg=Black
 highlight MatchParen            ctermbg=Magenta     ctermfg=Yellow        cterm=NONE
 " Window borders
-highlight StatusLine            ctermbg=Lightgrey   ctermfg=Black         cterm=NONE
-highlight StatusLineNC          ctermbg=Darkgrey    ctermfg=Lightgrey     cterm=NONE
-highlight VertSplit             ctermbg=DarkGrey    ctermfg=Lightgrey     cterm=BOLD
+highlight StatusLine            ctermbg=LightGray   ctermfg=Black         cterm=NONE
+highlight StatusLineNC          ctermbg=DarkGray    ctermfg=LightGray     cterm=NONE
+highlight VertSplit             ctermbg=DarkGray    ctermfg=LightGray     cterm=BOLD
 " Replacements for hidden text
 highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
 " Syntax items comments
@@ -133,10 +133,10 @@ highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=
 highlight Delimiter                                 ctermfg=Brown         cterm=NONE
 highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
 highlight String                ctermbg=Black       ctermfg=White         cterm=NONE
-highlight SpecialChar           ctermbg=Black       ctermfg=LightGrey     cterm=NONE
+highlight SpecialChar           ctermbg=Black       ctermfg=LightGray     cterm=NONE
 highlight Special                                   ctermfg=Brown         cterm=NONE
 highlight PreProc                                   ctermfg=Magenta       cterm=NONE
-highlight Underlined            ctermbg=Darkgrey    ctermfg=White         cterm=UNDERLINE
+highlight Underlined            ctermbg=DarkGray    ctermfg=White         cterm=UNDERLINE
 " Menus
 highlight Pmenu                 ctermbg=Black       ctermfg=White         cterm=NONE
 highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=NONE
