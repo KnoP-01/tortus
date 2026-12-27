@@ -93,6 +93,8 @@ highlight DiffDelete        guibg=#004646       guifg=#007070       gui=NONE
 highlight DiffAdd           guibg=#000046                           gui=NONE
 highlight DiffChange        guibg=#460000                           gui=NONE
 highlight DiffText          guibg=#8c0000                           gui=NONE
+" Quickfix
+highlight QuickFixLine      guibg=Yellow        guifg=Black
 
 " Console
 " Primary stuff
@@ -152,5 +154,7 @@ highlight DiffDelete            ctermbg=DarkCyan                          cterm=
 highlight DiffAdd               ctermbg=DarkBlue                          cterm=NONE
 highlight DiffChange                                                      cterm=NONE
 highlight DiffText              ctermbg=DarkRed     ctermfg=White         cterm=NONE
+" Quickfix
+highlight QuickFixLine          ctermbg=Yellow      ctermfg=Black
 
 " vim:sw=2 sts=2 et
