@@ -33,6 +33,7 @@ highlight link markdownCodeBlock  Operator
 highlight Normal            guibg=Black         guifg=Gray80        gui=NONE
 highlight Visual            guibg=Gray          guifg=Black         gui=BOLD
 highlight Search            guibg=Orange        guifg=Black         gui=BOLD
+highlight CurSearch         guibg=Yellow        guifg=Black
 " Cursor, lines, columns
 highlight Cursor            guibg=#00ff00       guifg=Black         gui=BOLD
 highlight CursorLine        guibg=Black                             gui=UNDERLINE 
