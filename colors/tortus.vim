@@ -108,10 +108,7 @@ highlight Search                ctermbg=Yellow      ctermfg=Black
 highlight CurSearch             ctermbg=Yellow      ctermfg=Black
 " Cursor, lines, columns
 highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
-highlight CursorLine            ctermbg=Black                             cterm=UNDERLINE
-if has("win32")
-  highlight CursorLine          ctermbg=DarkBlue
-endif
+highlight CursorLine            ctermbg=DarkBlue                          cterm=UNDERLINE
 highlight CursorLineNr          ctermbg=Black       ctermfg=Red           cterm=UNDERLINE,BOLD
 highlight CursorLineSign        ctermbg=Black       ctermfg=Yellow        cterm=NONE
 highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
@@ -166,5 +163,41 @@ highlight DiffChange            ctermbg=DarkRed                           cterm=
 highlight DiffText              ctermbg=DarkRed     ctermfg=White         cterm=NONE
 " Quickfix
 highlight QuickFixLine          ctermbg=Yellow      ctermfg=Black
+
+" Console with 256 colors (Claude Code addition)
+" Colors 0-15 depend on the palette of the terminal, these do not
+if &t_Co >= 256
+  " Fix <256-Color cursorline, Underline should work here, so no ctermbg needed
+  highlight CursorLine          ctermbg=Black
+  " Gray
+  highlight ColorColumn         ctermbg=234         ctermfg=NONE
+  " Orange
+  highlight Search              ctermbg=214
+  highlight CursorLineNr                            ctermfg=214
+  highlight CursorLineSign                          ctermfg=214
+  highlight Conceal             ctermbg=238         ctermfg=214
+  highlight Label                                   ctermfg=220
+  highlight Exception                               ctermfg=220
+  highlight Operator                                ctermfg=202
+  highlight Delimiter                               ctermfg=208
+  highlight Constant                                ctermfg=214
+  highlight String              ctermbg=234         ctermfg=214
+  highlight SpecialChar         ctermbg=234         ctermfg=208
+  highlight Special                                 ctermfg=214
+  " Green
+  highlight StatusLine          ctermbg=58          ctermfg=255
+  highlight StatusLineNC        ctermbg=238         ctermfg=106
+  highlight VertSplit           ctermbg=238         ctermfg=106
+  highlight Folded                                  ctermfg=149
+  highlight Type                                    ctermfg=83
+  highlight Typedef                                 ctermfg=148
+  highlight StorageClass                            ctermfg=149
+  highlight Continue                                ctermfg=58
+  " Diff
+  highlight DiffDelete          ctermbg=23          ctermfg=30
+  highlight DiffAdd             ctermbg=17
+  highlight DiffChange          ctermbg=52
+  highlight DiffText            ctermbg=88          ctermfg=NONE
+endif
 
 " vim:sw=2 sts=2 et
