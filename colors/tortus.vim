@@ -103,7 +103,7 @@ highlight Search                ctermbg=Green       ctermfg=Black         cterm=
 highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
 highlight CursorLine            ctermbg=Black
 if has("win32")
-  highlight CursorLine          ctermbg=Darkblue
+  highlight CursorLine          ctermbg=DarkBlue
 endif
 highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
 highlight ColorColumn           ctermbg=Black
@@ -115,7 +115,7 @@ highlight VertSplit             ctermbg=DarkGray    ctermfg=LightGray     cterm=
 " Replacements for hidden text
 highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
 " Syntax items comments
-highlight Comment                                   ctermfg=Darkgray      cterm=NONE
+highlight Comment                                   ctermfg=DarkGray      cterm=NONE
 highlight Todo                  ctermbg=Black       ctermfg=Red           cterm=NONE
 " Syntax items
 highlight Label                 ctermbg=Black       ctermfg=Brown         cterm=NONE
@@ -123,13 +123,13 @@ highlight Statement             ctermbg=Black       ctermfg=Yellow        cterm=
 highlight Exception             ctermbg=Black       ctermfg=Yellow        cterm=NONE
 highlight Movement              ctermbg=Black       ctermfg=Green         cterm=NONE
 highlight Continue              ctermbg=Black       ctermfg=Yellow        cterm=NONE
-highlight Identifier            ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
+highlight Identifier            ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
 highlight Sysvars               ctermbg=Black       ctermfg=White         cterm=NONE
-highlight Function              ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
-highlight BuildInFunction       ctermbg=Black       ctermfg=Darkcyan      cterm=NONE
-highlight Type                                      ctermfg=Darkgreen     cterm=NONE
-highlight Typedef                                   ctermfg=Darkgreen     cterm=NONE
-highlight StorageClass                              ctermfg=Darkgreen     cterm=NONE
+highlight Function              ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
+highlight BuildInFunction       ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
+highlight Type                                      ctermfg=DarkGreen     cterm=NONE
+highlight Typedef                                   ctermfg=DarkGreen     cterm=NONE
+highlight StorageClass                              ctermfg=DarkGreen     cterm=NONE
 highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=NONE
 highlight Delimiter                                 ctermfg=Brown         cterm=NONE
 highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
@@ -143,14 +143,14 @@ highlight Pmenu                 ctermbg=Black       ctermfg=White         cterm=
 highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=NONE
 " Nontext stuff
 highlight NonText                                   ctermfg=Red           cterm=NONE
-highlight SpecialKey                                ctermfg=Darkred       cterm=NONE
+highlight SpecialKey                                ctermfg=DarkRed       cterm=NONE
 " Tabs are linked in the GUI part of this file, see also highlight Title
 " Interaction
 highlight Title                                     ctermfg=Yellow        cterm=NONE
 " Diff
-highlight DiffDelete            ctermbg=Darkcyan                          cterm=NONE
-highlight DiffAdd               ctermbg=Darkblue                          cterm=NONE
+highlight DiffDelete            ctermbg=DarkCyan                          cterm=NONE
+highlight DiffAdd               ctermbg=DarkBlue                          cterm=NONE
 highlight DiffChange                                                      cterm=NONE
-highlight DiffText              ctermbg=Darkred     ctermfg=White         cterm=NONE
+highlight DiffText              ctermbg=DarkRed     ctermfg=White         cterm=NONE
 
 " vim:sw=2 sts=2 et
