@@ -31,6 +31,9 @@ Put the following line in your .vimrc to use this color scheme:
 
     colorscheme tortus
 
+Tip: If your terminal supports fewer than 256 colors, tortus looks best with
+dark yellow (aka brown) set to an orange tone (#ff8000/255,128,0) in your
+color palette.
 
 [1]: https://www.vim.org/scripts/script.php?script_id=111
 [2]: https://www.vim.org/scripts/script.php?script_id=1393

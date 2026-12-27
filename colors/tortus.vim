@@ -1,11 +1,15 @@
 " Vim color file
 " Designed to be used with the syntax files for KRL and Rapid
 " Maintainer: Patrick Meiser-Knosowski <knosowski@graeffrobotics.de>
-" Version: 1.9.0
+" Version: 2.0.0
 " Last Change: 27. Dec 2026
 "
 " The old tortus.vim has not been maintained for a long time now.
 " tortusless.vim has taken its place.
+"
+" Tip: If your terminal supports fewer than 256 colors, tortus 
+"      looks best with dark yellow (aka brown) set to orange 
+"      (#ff8000/255,128,0) in your color palette.
 "
 " Credits: Thorsten Maerz (torte.vim vimscript #111), 
 "          Sergei Matusevich (motus.vim vimscript #1393) and 
@@ -100,34 +104,39 @@ highlight QuickFixLine      guibg=Yellow        guifg=Black
 " Primary stuff
 highlight Normal                ctermbg=Black       ctermfg=LightGray     cterm=NONE
 highlight Visual                ctermbg=Gray        ctermfg=Black         cterm=NONE
-highlight Search                ctermbg=Green       ctermfg=Black         cterm=NONE
+highlight Search                ctermbg=Yellow      ctermfg=Black
+highlight CurSearch             ctermbg=Yellow      ctermfg=Black
 " Cursor, lines, columns
 highlight Cursor                ctermbg=Green       ctermfg=Black         cterm=BOLD
-highlight CursorLine            ctermbg=Black
+highlight CursorLine            ctermbg=Black                             cterm=UNDERLINE
 if has("win32")
   highlight CursorLine          ctermbg=DarkBlue
 endif
+highlight CursorLineNr          ctermbg=Black       ctermfg=Red           cterm=UNDERLINE,BOLD
+highlight CursorLineSign        ctermbg=Black       ctermfg=Yellow        cterm=NONE
 highlight FoldColumn            ctermbg=Black       ctermfg=White         cterm=BOLD
-highlight ColorColumn           ctermbg=Black
+highlight SignColumn            ctermbg=Black       ctermfg=Magenta       cterm=NONE
+highlight ColorColumn           ctermbg=DarkGray    ctermfg=White
 highlight MatchParen            ctermbg=Magenta     ctermfg=Yellow        cterm=NONE
 " Window borders
-highlight StatusLine            ctermbg=LightGray   ctermfg=Black         cterm=NONE
-highlight StatusLineNC          ctermbg=DarkGray    ctermfg=LightGray     cterm=NONE
-highlight VertSplit             ctermbg=DarkGray    ctermfg=LightGray     cterm=BOLD
+highlight StatusLine            ctermbg=Gray        ctermfg=Black         cterm=NONE
+highlight StatusLineNC          ctermbg=DarkGray    ctermfg=Gray          cterm=NONE
+highlight VertSplit             ctermbg=DarkGray    ctermfg=Gray          cterm=BOLD
 " Replacements for hidden text
+highlight Conceal               ctermbg=DarkGray    ctermfg=Brown         cterm=NONE
 highlight Folded                ctermbg=Black       ctermfg=Green         cterm=NONE
 " Syntax items comments
 highlight Comment                                   ctermfg=DarkGray      cterm=NONE
-highlight Todo                  ctermbg=Black       ctermfg=Red           cterm=NONE
+highlight Todo                  ctermbg=DarkGray    ctermfg=White         cterm=NONE
 " Syntax items
 highlight Label                 ctermbg=Black       ctermfg=Brown         cterm=NONE
 highlight Statement             ctermbg=Black       ctermfg=Yellow        cterm=NONE
-highlight Exception             ctermbg=Black       ctermfg=Yellow        cterm=NONE
+highlight Exception             ctermbg=Black       ctermfg=Brown         cterm=NONE
 highlight Movement              ctermbg=Black       ctermfg=Green         cterm=NONE
 highlight Continue              ctermbg=Black       ctermfg=Yellow        cterm=NONE
 highlight Identifier            ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
 highlight Sysvars               ctermbg=Black       ctermfg=White         cterm=NONE
-highlight Function              ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
+highlight Function              ctermbg=Black       ctermfg=Cyan          cterm=NONE
 highlight BuildInFunction       ctermbg=Black       ctermfg=DarkCyan      cterm=NONE
 highlight Type                                      ctermfg=DarkGreen     cterm=NONE
 highlight Typedef                                   ctermfg=DarkGreen     cterm=NONE
@@ -136,23 +145,24 @@ highlight Operator              ctermbg=Black       ctermfg=Brown         cterm=
 highlight Delimiter                                 ctermfg=Brown         cterm=NONE
 highlight Constant              ctermbg=Black       ctermfg=White         cterm=NONE
 highlight String                ctermbg=Black       ctermfg=White         cterm=NONE
-highlight SpecialChar           ctermbg=Black       ctermfg=LightGray     cterm=NONE
+highlight SpecialChar           ctermbg=DarkGray    ctermfg=Brown         cterm=NONE
 highlight Special                                   ctermfg=Brown         cterm=NONE
 highlight PreProc                                   ctermfg=Magenta       cterm=NONE
 highlight Underlined            ctermbg=DarkGray    ctermfg=White         cterm=UNDERLINE
 " Menus
-highlight Pmenu                 ctermbg=Black       ctermfg=White         cterm=NONE
-highlight PmenuSel              ctermbg=Magenta     ctermfg=Black         cterm=NONE
+highlight Pmenu                 ctermbg=DarkGray    ctermfg=White         cterm=NONE
+highlight PmenuSel              ctermbg=Green       ctermfg=Black         cterm=NONE
+highlight WildMenu              ctermbg=Cyan        ctermfg=Black         cterm=NONE
 " Nontext stuff
-highlight NonText                                   ctermfg=Red           cterm=NONE
-highlight SpecialKey                                ctermfg=DarkRed       cterm=NONE
+highlight NonText                                   ctermfg=DarkRed       cterm=NONE
+highlight SpecialKey                                ctermfg=Red           cterm=NONE
 " Tabs are linked in the GUI part of this file, see also highlight Title
 " Interaction
 highlight Title                                     ctermfg=Yellow        cterm=NONE
 " Diff
 highlight DiffDelete            ctermbg=DarkCyan                          cterm=NONE
-highlight DiffAdd               ctermbg=DarkBlue                          cterm=NONE
-highlight DiffChange                                                      cterm=NONE
+highlight DiffAdd               ctermbg=Blue                              cterm=NONE
+highlight DiffChange            ctermbg=DarkRed                           cterm=NONE
 highlight DiffText              ctermbg=DarkRed     ctermfg=White         cterm=NONE
 " Quickfix
 highlight QuickFixLine          ctermbg=Yellow      ctermfg=Black
