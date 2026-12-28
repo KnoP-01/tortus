@@ -1,9 +1,9 @@
 # tortus
-Designed to be used with the syntax files for [KRL][4] and [RAPID][5].
+A dark, high-contrast [Vim][7] color scheme designed to be used with the syntax
+files for [KRL][4] and [RAPID][5].
 
-tortus.vim has not been maintained for a long time now. It has been replaced
-by tortusless.vim. The old tortusless.vim file is kept for backward
-compatibility.
+Since version 2.0.0 tortus and tortusless are the same. The old tortusless.vim
+file is kept for backward compatibility.
 
 Use [release v1.0.15][6] if you want the old tortus.
 
@@ -11,7 +11,7 @@ Use [release v1.0.15][6] if you want the old tortus.
 color scheme
  
 ## description
-This colorscheme started out based on [torte.vim][1], [motus.vim][2] and
+This color scheme started out based on [torte.vim][1], [motus.vim][2] and
 [metacosm.vim][3] but has evolved a lot since.
 
 tortus.vim example KRL
@@ -41,3 +41,4 @@ color palette.
 [4]: https://github.com/KnoP-01/krl-for-vim9
 [5]: https://github.com/KnoP-01/rapid-for-vim
 [6]: https://github.com/KnoP-01/tortus/releases/tag/v1.0.15
+[7]: https://github.com/vim/vim
